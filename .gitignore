@@ -8,7 +8,6 @@ __pycache__/
 *.log
 
 # База данных и локальные файлы
-db.sqlite3
 local_settings.py
 .env
 .env.*
