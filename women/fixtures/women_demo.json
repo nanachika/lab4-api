@@ -1,0 +1,52 @@
+[
+  {
+    "model": "women.category",
+    "pk": 1,
+    "fields": {
+      "name": "Классика"
+    }
+  },
+  {
+    "model": "women.category",
+    "pk": 2,
+    "fields": {
+      "name": "Современное"
+    }
+  },
+  {
+    "model": "women.women",
+    "pk": 1,
+    "fields": {
+      "title": "Анна",
+      "content": "Демонстрационная запись из фикстуры.",
+      "time_create": "2026-12-16T10:00:00Z",
+      "time_update": "2026-12-16T10:00:00Z",
+      "is_published": true,
+      "cat": 1
+    }
+  },
+  {
+    "model": "women.women",
+    "pk": 2,
+    "fields": {
+      "title": "Мария",
+      "content": "Вторая демонстрационная запись.",
+      "time_create": "2026-12-16T10:05:00Z",
+      "time_update": "2026-12-16T10:05:00Z",
+      "is_published": true,
+      "cat": 2
+    }
+  },
+  {
+    "model": "women.women",
+    "pk": 3,
+    "fields": {
+      "title": "Елена",
+      "content": "Запись без категории (cat = null).",
+      "time_create": "2026-12-16T10:10:00Z",
+      "time_update": "2026-12-16T10:10:00Z",
+      "is_published": false,
+      "cat": null
+    }
+  }
+]
